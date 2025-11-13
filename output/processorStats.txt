@@ -1,0 +1,6 @@
+ID, idle time, active time
+0, 52, 553
+1, 69, 536
+2, 97, 508
+Average active: 532.333
+Average idle: 72.6667
